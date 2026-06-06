@@ -1,0 +1,4 @@
+interface:
+  display_name: "React Test Generator"
+  short_description: "Generate React component and UI behavior tests"
+  default_prompt: "Generate focused React tests for this component or UI flow."

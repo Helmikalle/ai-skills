@@ -1,0 +1,7 @@
+interface:
+  display_name: "Architecture Guidelines"
+  short_description: "Architecture guidance for Java and React."
+  default_prompt: "Use $architecture-guidelines to plan software architecture, compare implementation tradeoffs, and choose practical patterns for Java, Spring Boot, React, and AI-assisted development work."
+
+policy:
+  allow_implicit_invocation: true
