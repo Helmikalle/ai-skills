@@ -1,8 +1,8 @@
 # AI Skills
 
-Reusable AI skills and agents for local software development workflows.
+Reusable AI skills and agents for local workflows.
 
-This project starts with skill definitions before introducing agents. Each skill is intended to be independently usable, explicit about inputs and outputs, and practical for Java/Spring Boot repositories.
+This project starts with skill definitions before introducing agents. Each skill is intended to be independently usable, explicit about inputs and outputs, and practical for repeatable work such as software development analysis or personal finance data preparation.
 
 ## Recommended Structure
 
@@ -11,6 +11,12 @@ ai-skills/
   README.md
   ROADMAP.md
   skills/
+    finance-tax/
+      finnish-investment-tax-preparer/
+        SKILL.md
+        references/
+        templates/
+        scripts/
     project-onboarding-mapper/
       SKILL.md
       templates/
@@ -49,6 +55,7 @@ ai-skills/
 
 | Skill | Purpose | Primary Output |
 | --- | --- | --- |
+| `finnish-investment-tax-preparer` | Prepare Finnish investment tax reporting spreadsheets from foreign broker exports. | Reviewable tax working sheets with audit trail. |
 | `project-onboarding-mapper` | Map an unfamiliar or forgotten repository and recommend where to resume development. | Project onboarding map with starting tasks. |
 | `java-refactor-planner` | Analyze Java code and produce safe, staged refactoring plans. | Refactoring plan with risks and validation steps. |
 | `java-test-generator` | Propose focused unit and integration tests for Java/Spring code. | Test plan and test case specifications. |
@@ -58,10 +65,12 @@ ai-skills/
 
 ## Design Principles
 
-- Start with markdown-only skills.
+- Start with markdown-only skills unless deterministic data processing is central to the skill.
 - Keep each skill usable without an agent.
 - Prefer explicit inputs and outputs over hidden conventions.
 - Add automation only after the manual workflow is useful.
-- Optimize for local repository analysis first.
-- Keep Java/Spring Boot as the main target.
+- Keep scripts deterministic, reviewable, and tied to clear input/output files.
+- Group clearly different domains under folders such as `finance-tax/`.
+- Optimize software-development skills for local repository analysis first.
+- Keep Java/Spring Boot as the main target for software-development skills.
 - Use Python for the first agent implementation.

@@ -1,0 +1,9 @@
+# Private working files and financial exports
+work/
+*.xlsx
+*.xls
+*.csv
+!skills/**/templates/*.csv
+!skills/**/examples/*.csv
+__pycache__/
+*.pyc

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Finnish Investment Tax Preparer"
+  short_description: "Prepare Finnish tax spreadsheets from broker exports"
+  default_prompt: "Use $finnish-investment-tax-preparer to turn my broker export into Finnish investment tax reporting spreadsheets."

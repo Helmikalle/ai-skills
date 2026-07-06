@@ -1,0 +1,4 @@
+transaction_id,account_id,trade_date,settlement_date,type,symbol,security_name,quantity,price,currency,gross_amount,fees,taxes,net_amount,source_file,source_row,notes
+B1,shareworks-1,2020-01-15,2020-01-17,BUY,ACME,Acme Corp,10,100.00,CAD,1000.00,5.00,0,1005.00,example.csv,2,
+B2,shareworks-1,2021-06-10,2021-06-14,BUY,ACME,Acme Corp,5,120.00,CAD,600.00,3.00,0,603.00,example.csv,3,
+S1,shareworks-1,2024-03-20,2024-03-22,SELL,ACME,Acme Corp,12,150.00,CAD,1800.00,6.00,0,1794.00,example.csv,4,
